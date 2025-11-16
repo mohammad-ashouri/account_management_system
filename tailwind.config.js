@@ -18,11 +18,6 @@ export default {
             },
         },
     },
-
-    safelist: [
-        { pattern: /translate-x-\[.*\]/ },
-        { pattern: /shadow-\[.*\]/ },
-    ],
     plugins: [
         forms,
         'tailwindcss-rtl'
